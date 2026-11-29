@@ -1,0 +1,16 @@
+using '../shared.bicep'
+
+param location = 'westus2'
+param logAnalyticsWorkspaceName = 'guitar-chords-logs01'
+param containerAppsEnvironmentName = 'guitar-chords-container-env01'
+param foundryAccountName = 'guitar-chord-foundry01'
+param containerRegistryName = 'bardsbeachhead01'
+param virtualNetworkName = 'guitar-chords-vnet'
+param virtualNetworkAddressPrefix = '10.0.0.0/16'
+param containerAppsSubnetAddressPrefix = '10.0.0.0/23'
+param privateEndpointSubnetAddressPrefix = '10.0.2.0/27'
+param foundryPrivateEndpointName = 'guitar-chords-foundry-pe'
+param foundryDeploymentName = 'chat'
+param foundryModelName = 'gpt-oss-120b'
+param foundryModelVersion = '1'
+param foundryDeploymentCapacity = 10
